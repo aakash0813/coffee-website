@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia</title>
+    <link rel="stylesheet" href="test.css" />
+</head>
+<body>
+<header>
+   <nav class="navbar">
+    <div class="logo">
+        <img src="new logo.jpeg" alt="">
+    </div>
+
+    <div class="hamburger">
+        ☰
+    </div>
+
+    <ul class="nav-links">
+        <li ><a href="#home" class="homeButton">Home</a></li>
+        <li ><a href="#menu" class="menuButton">Order</a></li>
+        <li><a href="#about"class="aboutButton" >About</a></li>
+    </ul>
+
+    <div class="account">
+        <img class="avatar" src="avatar.png" alt="">
+        <img class="shoppingCart" src="shopping-cart.png" alt="">
+    </div>
+</nav>
+
+</header>
+<section id="homeSection" class="brandName">
+    <div class="name">
+        <h4>Aurelia</h4>
+    </div>
+
+<div class="slider-container">
+
+    <!-- Left Arrow -->
+    <button class="arrow left" onclick="prevTopic()">&#8592;</button>
+
+    <!-- Topic 1 -->
+    <div class="topic slide active">
+        <div class="topicImage">
+            <img class="coffeeImg" src="BEVERAGE_APP_1_4a3a05b636.png" alt="">
+        </div>
+        <div class="topicInfo">
+            <h5>New</h5>
+            <h2>Try the Blonde Roast!</h2>
+            <h4>Bright,sweet citrus notes and a smooth body makes this a classic.</h4>
+        </div>
+        <div class="infoButton">
+            <button class="infobutton">Know More</button>
+        </div>
+    </div>
+
+    <!-- Topic 2 -->
+    <div class="topic slide decor">
+        <div class="topicImage">
+            <img class="coffeeImg" src="decor.png" alt="">
+        </div>
+        <div class="topicInfo">
+            <h5></h5>
+            <h2>Every sip will bring you a surprise</h2>
+            <h4>Enjoy gifts like festive candle/ Bearista Keychain, Bearista Plushie Or Canvas Hiking Bag with your spends</h4>
+        </div>
+        <div class="infoButton">
+            <button class="infobutton">Know More</button>
+        </div>
+    </div>
+
+    <!-- Right Arrow -->
+    <button class="arrow right" onclick="nextTopic()">&#8594;</button>
+
+</div>
+
+
+
+
+      <div class="handcrafted">
+        <div class="handcraftedInfo">
+            <h1>Handcrafted Curations</h1>
+        </div>
+<div class="handcraftedProducts">
+
+    <div class="festive" data-category="festive">
+        <img src="festive spl.jpeg">
+        <h5>Festive Special</h5>
+    </div>
+
+    <div class="festive" data-category="bestseller">
+        <img src="best.jpg">
+        <h5>Bestseller</h5>
+    </div>
+
+    <div class="festive" data-category="drinks">
+        <img src="Drinks.jpg">
+        <h5>Drinks</h5>
+    </div>
+
+    <div class="festive" data-category="food">
+        <img src="Harissa Chicken sourdough sandwich.png">
+        <h5>Food</h5>
+    </div>
+
+    <div class="festive" data-category="merch">
+        <img src="Merchandise.jpg">
+        <h5>Merchandise</h5>
+    </div>
+
+    <div class="festive" data-category="home">
+        <img src="coffee at home.jpeg">
+        <h5>Coffee At Home</h5>
+    </div>
+
+</div>
+
+              </div>
+
+    <div class="recommends">
+        <div class="recommendsInfo">
+            <h1>Barista Recommends</h1>
+            <img src="greyleafright.svg" alt="">
+        </div>
+
+        <div class="recommendsProduct">
+            <div class="recommendsProductImg">
+                <img src="best.jpg" alt="">
+                <h5>₹441</h5>
+            </div>
+            <div class="recommendsProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Java chip frappuccino</h5>
+                <p>TALL(354ML)392KCAL</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div class="footerLogo">
+            <img src="new logo.jpeg" alt="">
+        </div>
+        <div class="footerAboutus">
+            <ul>About Us</ul>
+               <li class="heritageButton">Our Heritage</li>
+               <li class="houseButton">Coffeehouse</li>
+               <li class="companyButton">Our Company</li>
+        </div>
+        <div class="footerResponsibility">
+            <ul>Responsibility</ul>
+            <li>Diversity</li>
+            <li>Community</li>
+            <li>Ethical Sourcing</li>
+            <li>Environmental Stewardship</li>
+        </div>
+        <div class="footerLegal">
+            <ul>Legal</ul>
+            <li>Disclaimer</li>
+        </div>
+        
+        <div class="footerQuicklinks">
+            <ul>Quick Links</ul>
+            <li>FAQs</li>
+            <li>Customer Service</li>
+            <li>Delivery</li>
+            <li>Loyalty Program Terms and Conditions</li>
+            <li>Privacy Policy</li>
+            <li>Beverage Subscription</li>
+
+        </div>
+   
+    </div>
+    <div class="hr">
+    <hr width="100%" size="2">
+   </div>
+
+    
+   <div class="footerFinal">
+    <p class="pInfo">  Privacy Statement  |  Terms of Use  |  Contact Us</p>
+    <p class="info">© 2025 Aurelia Coffee Company. All rights reserved.</p>
+   </div>
+
+</section>
+   <section id="menuSection" class="menuSection hidden">
+
+    
+
+    <!-- CATEGORY BUTTONS -->
+    <div class="menuCategories">
+
+        <button class="categoryBtn" data-category="festive">Festive Specials</button>
+        <button class="categoryBtn" data-category="bestseller">Bestseller</button>
+        <button class="categoryBtn" data-category="drinks">Drinks</button>
+        <button class="categoryBtn" data-category="food">Food</button>
+        <button class="categoryBtn" data-category="merch">Merchandise</button>
+        <button class="categoryBtn" data-category="home">Coffee At Home</button>
+        <button class="categoryBtn" data-category="ready">Ready To Eat</button>
+
+    </div>
+
+    <!-- PRODUCT SECTIONS (HIDDEN UNTIL CLICKED) -->
+
+    <div id="festive" class="productList hidden">
+        <h4 class="headding">Festive Special</h4>
+        <p class="sub-headding">Everyone's favorite Aurelia put together in a specially curated collection.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Signature Irish Matcha.png" alt="">
+                <h5>₹446</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Signature Irish Matcha</h5>
+                <p>TALL(TALL (354 ml)) .282 kcal</p>
+                 <p class="productInfo">Bailey’s Irish Cream flavoured milk, topped with a vibrant and refreshing matcha foam with a sprinkle of Mocha powder.</p>
+                <button>Add Item</button>
+            </div>
+            
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Signature Irish Cold Brew.png" alt="">
+                <h5>₹393</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Signature Irish Cold Brew</h5>
+                <p>SHORT(SHORT(237 ml)).87kcal</p>
+                <p class="productInfo">Bold smooth Cold brew topped with Bailey’s Irish Cream flavoured Sweet cream and garnished with Mocha powder dust.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Signature Irish Frappuccino.png" alt="">
+                <h5>₹519</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Signature Irish Frappuccino</h5>
+                <p>TALL(TALL (354 ml) ) .304 kcal</p>
+                <p class="productInfo">Smooth espresso with hint of Bailey’s Irish Cream flavour , and garnished with whipped topping and mocha powder dust.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Signature Irish Latte.png" alt="">
+                <h5>₹446</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Signature Irish Latte</h5>
+                <p>SHORT(SHORT(237ml)).279kcal</p>
+                <p class="productInfo">Aurelia Signature latte paired with Bailey’s Irish Cream flavour topped with a sprinkle of mocha powder.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Chocolate Foam Cold Brew.png" alt="">
+                <h5>₹420</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Chocolate Foam Cold Brew</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                <p class="productInfo">Aurelia Signature Cold Brew topped with a delicious chocolate foam to elevate your cold brew experience</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Apple Grapefruit Refresher.png" alt="">
+                <h5>₹350</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Apple Grapefruit Refresher</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                <p class="productInfo">A vibrant fusion of crisp apple and tangy grapefruit flavours. This Aurelia Refresher delivers a bright, fruity burst that’s as uplifting as it is refreshing.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+    <div id="bestseller" class="productList hidden">
+              <h4 class="headding">Bestseller</h4>
+        <p class="sub-headding">Everyone's favorite Aurelia put together in a specially curated collection.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="best.jpg" alt="">
+                <h5>₹441</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Java chip frappuccino</h5>
+                <p>TALL(354 ml) .392 kcal</p>
+                 <p class="productInfo">Mocha sauce and Frappuccino® chips blended with with Frappuccino® roast coffee and milk and ice, then topped with whipped vanilla topping and mocha drizzle to bring you endless java joy.</p>
+                <button>Add Item</button>
+                
+            </div>
+          
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Double Chocolate Chip Frappuccino.jpg" alt="">
+                <h5>₹492</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Chocolate Chip Frappuccino</h5>
+                <p>TALL(354 ml) .415 kcal</p>
+                <p class="productInfo">Rich mocha-flavored sauce meets up with chocolaty chips, milk and ice. Top it off with whipped vanilla topping and mocha drizzle for a real party in your mouth. A coffee Free Delight</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Picco Cappuccino.jpg" alt="">
+                <h5>₹194</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Picco Cappuccino</h5>
+                <p>PICCO(180 ml) .95 kcal</p>
+                <p class="productInfo">Dark, Rich in flavour espresso lies in wait under a smoothed and stretched layer of thick foam. It's truly the height of our baristas' craft.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Caffe Americano.jpg" alt="">
+                <h5>₹309</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Caffe Americano</h5>
+                <p>SHORT(237 mL) .0 kcal</p>
+                <p class="productInfo">Rich in flavour, full-bodied espresso with hot water in true European style.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Cold coffee.jpg" alt="">
+                <h5>₹404</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Cold coffee</h5>
+                <p>TALL(354 ml) .354 kcal</p>
+                <p class="productInfo">Everybody’s favourite indulgence. Crafted expertly with premium espresso, blended with milk, and perfected with a hint of vanilla in every sip.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+    <div id="drinks" class="productList hidden">
+          <h4 class="headding">Espresso</h4>
+        <p class="sub-headding">Our smooth signature Espresso Roast with rich flavor and caramelly sweetness is at the very heart of everything we do.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Toffee Nut Crunch Latte.png" alt="">
+                <h5>₹446</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Toffee Nut Crunch Latte</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                <p class="productInfo">Delight your senses with our Toffee Nut Crunch Latte. A perfect combination of steamed milk, our signature espresso, heartwarming flavors of buttery toffee and the warmth of toasted nuts. Topped with whipped toffee nut topping and graham crackers.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Iced Toffee Nut Crunch Latte.jpg" alt="">
+                <h5>₹498</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Iced Toffee Nut Crunch Latte</h5>
+                <p>TALL(TALL (354 ml) ) .280 kcal</p>
+                <p class="productInfo">Delight your senses with our Iced Toffee Nut Crunch Latte. A perfect combination of velvety milk, our signature espresso, heartwarming flavors of buttery toffee and the warmth of toasted nuts. Topped with whipped toffee nut topping and graham crackers. Served over ice.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Iced Crunchy Red Hat Mocha.jpg" alt="">
+                <h5>₹498</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Iced Crunchy Red Hat Mocha</h5>
+                <p>TALL(TALL (354 ml) ) .396 kcal</p>
+                <p class="productInfo">Almost too cute to drink, our Iced Crunchy Red Hat Mocha Latte combines velvety milk, our signature Espresso, decadent mocha, a generous amout of whipped vanilla topping with a whipped chocolate hat and strawberry drizzle, finished with crunchy graham crackers. This beverage is not just a delight for your eyes but also a party in your mouth. Served over ice.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Classic Iced Coffee.png" alt="">
+                <h5>₹236</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Classic Iced Coffee</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                <p class="productInfo">Savour our premium coffee made with top 3% Arabica beans in an all new iced avatar. Frothy iced shaken espresso flavoured with brown sugar and topped with milk for a refreshing and chic pick me up drink.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Classic Hot Coffee.png" alt="">
+                <h5>₹157</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Classic Hot Coffee</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                <p class="productInfo">Savour our premium coffee made with top 3% Arabica beans in an all new avatar. Aurelia Signature espresso paired with condensed milk for an ideal blend of sweetness and caafeine boost</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Jaggery Cloud Latte.png" alt="">
+                <h5>₹378</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Jaggery Cloud Latte</h5>
+                <p>SHORT(237 ml) .169 kcal</p>
+                <p class="productInfo">Bold, coffee-forward latte topped with a cloud of luscious jaggery flavoured cold foam.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Honey Oat Flat White.jpg" alt="">
+                <h5>₹435</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Honey Oat Flat White</h5>
+                <p>SHORT(237 ml) .114 kcal</p>
+                 <p class="productInfo">Your daily cup of coffee gets even better in our Plant-Based Oat special, sweetened with Honey.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Blonde Almond Latte.jpg" alt="">
+                <h5>₹430</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Blonde Almond Latte</h5>
+                <p>SHORT(237 ml) .64 kcal</p>
+                 <p class="productInfo">Ditch the dairy with our Plant-Based Almond special, paired with the subtle sweetness of our Signature Blonde Roast Espresso.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Hot toddy Americano.png" alt="">
+                <h5>₹341</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Hot toddy Americano</h5>
+                <p>SHORT(237 ml) .84 kcal</p>
+                 <p class="productInfo">Enjoy the Winter season with the comforting flavours of hot toddy perfectly paired with Aurelia signature americano</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Tamrind Shikanji Cold brew.png" alt="">
+                <h5>₹383</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Tamrind Shikanji Cold brew</h5>
+                <p>SHORT(237 ml) .55 kcal</p>
+                 <p class="productInfo">A must try fusion — Tamarind Shikanji Cold Brew pairs the tangy zest of Shikanji with the smooth notes of Signature cold brew.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+    <div id="food" class="productList hidden">
+             <h4 class="headding">Sandwiches & Wraps</h4>
+        <p class="sub-headding">Signature breads made with fresh ingredients and in-house sauces.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Chicken Salad Sandwich.png" alt="">
+                <h5>294</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="nonveg.svg" alt="">
+                <h5>Chicken Salad Sandwich</h5>
+                <p>Per Serve (185 g) - 574 kcal</p>
+                <p class="productInfo">Tender chicken mixed with julienned colored bell peppers, green leafy lettuce, and a creamy mustard mayonnaise mixture.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Smoked Chicken & Salami Sandwich.png" alt="">
+                <h5>₹399</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="nonveg.svg" alt="">
+                <h5>Smoked Chicken Sandwich</h5>
+                <p>Per Serve (150 g) - 399 kcal</p>
+                <p class="productInfo">A hearty Smoked Chicken & Salami Sandwich with tender smoked chicken, chicken salami and egg white, all nestled between two slices of poppy seed bread.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Chicken Tikka Sandwich.png" alt="">
+                <h5>₹336</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="nonveg.svg" alt="">
+                <h5>Chicken Tikka Sandwich </h5>
+                <p>Per Serve (180 g) - 609 kcal</p>
+                <p class="productInfo">Tandoori marinated and roasted chicken in a spiced and creamy tomato-based gravy on a bed of chopped spinach, sandwiched in a brown bread.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Harissa Chicken sourdough sandwich.png" alt="">
+                <h5>₹462</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="nonveg.svg" alt="">
+                <h5>Chicken sourdough sandwich</h5>
+                <p>Per Serve (160 g )  - 555 kcal</p>
+                <p class="productInfo">Bold flavors of harissa grilled chicken, paired perfectly with the crunch of grilled sourdough</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Tofu Spinach Croissant Sandwich.png" alt="">
+                <h5>₹367</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Tofu Spinach Croissant Sandwich</h5>
+                <p>Per Serve (205 g )  - 595 kcal</p>
+                <p class="productInfo">Scrambled tofu & spinach with Cheddar cheese & feta spread encased in a buttery & herbed croissant for a savory delight</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Basil Pesto Chicken Focaccia SW.png" alt="">
+                <h5>₹409</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="nonveg.svg" alt="">
+                <h5>Basil Pesto Chicken Focaccia SW</h5>
+                <p>Per Serve (205 g )  - 595 kcal</p>
+                <p class="productInfo">Tender shredded chicken tossed in a lush basil pesto sauce, paired with garlic and herb aioli and a tangy tomato spread - all sandwiched in a sesame and chilli flake focaccia.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Avocado Salsa Sandwich.png" alt="">
+                <h5>₹462</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Avocado Salsa Sandwich</h5>
+                <p>Per Serve (170 g )  - 37 kcal</p>
+<p class="productInfo">A flavourful Avocado Sandwich with creamy guacamole, refreshing salsa, and crunchy sunflower seed bread.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Four Cheese Melt Focaccia.png" alt="">
+                <h5>₹414</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Four Cheese Melt Focaccia</h5>
+                <p>Per Serve (200 g )  - 664 kcal</p>
+<p class="productInfo">With two decks of cheesy goodness, indulge in a sandwich like no other. Yellow cheddar, mozzarella, cream cheese and processed cheese, all elevated with a drizzle of chilli oil.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+    <div id="merch" class="productList hidden">
+          <h4 class="headding">Festive Specials</h4>
+        <p></p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Starbucks Diwali Mug.png" alt="">
+                <h5>₹765</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <h5>Aurelia Diwali Mug</h5>
+                <p>A mug that is perfect for enjoying your favorite brew as you celebrate the festive season. A must have that makes every sip feel like a celebration.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Diwali Bearista Keychain 2025.jpg" alt="">
+                <h5>₹395</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <h5>Diwali Bearista Keychain 2025</h5>
+<p class="productInfo">Bearista Keychain gets a festive glowup. A must have collectible for your everyday use.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Starbucks luv Mug.png" alt="">
+                <h5>₹765</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <h5>Aurelia Diwali Mug</h5>
+                <p>A mug that is perfect for enjoying your favorite brew as you celebrate the festive season. A must have that makes every sip feel like a celebration.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="bottle.jpg" alt="">
+                <h5>₹1400</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <h5>Festive Tumbler 591ML</h5>
+<p class="productInfo">Gift the spirit of Diwali stainless-steel tumbler. Perfect as your daily hydration companion.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Merchandise.jpg" alt="">
+                <h5>₹765</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <h5>Diwali Mug</h5>
+                <p class="productInfo">A mug that is perfect for enjoying your favorite brew as you celebrate the festive season. A must have that makes every sip feel like a celebration.</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+       
+   </div>
+    </div>
+
+    <div id="home" class="productList hidden">
+          <h4 class="headding">Wholebeans</h4>
+        <p class="sub-headding">Exclusive range of coffee beans roasted to perfection.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Diwali Blend 250g Pack.jpg" alt="">
+                <h5>₹1300</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Diwali Blend 250g Pack</h5>
+                <p></p>
+                 <p class="productInfo">Enwrap your senses in notes of dusted cocoa that melt into a syrupy body with a crisp candied ginger finish. Treat your taste buds to a celebratory flavour brewed using a siphon for a visually stunning coffee experience.</p>        
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Kenya.jpg" alt="">
+                <h5>₹1100</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Kenya</h5>
+                <p></p>
+                <p class="productInfo">Beloved, like the elephant that symbolizes it. Bold, like the sun coming up over the Great Rift Valley.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Sumatra.jpg" alt="">
+                <h5>₹1100</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Sumatra</h5>
+                <p></p>
+                <p class="productInfo">It has a full, buttery body with virtually no acidity, so the coffee’s intensity and flavour simply lingers on your tongue. Make no mistake, this is a slurping coffee. At its best, there’s no mistaking the concentrated herbal notes and earthy aroma.</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Via - Columbia.jpg" alt="">
+                <h5>₹530</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Via - Columbia</h5>
+                <p></p>
+                <p class="productInfo">This Colombian marvel erupts on the palate with a juicy feel and robust flavors, a testament to the hearty riches of volcanic soils. Its remarkable finish, dry with hints of walnut, lifts this superior coffee into a class of its own. One sip and you’ll agree it’s worth every step of the climb</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Via - Italian Roast.jpg" alt="">
+                <h5>₹530</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Via - Italian Roast</h5>
+                <p></p>
+                <p class="productInfo">Now you can enjoy our bold and roasty-sweet Italian Roast in an instant. Just tear open a pack of Aurelia VIA® Ready Brew and add water. Let the coffee brew 10 seconds, stir, savor and enjoy</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+    <div id="ready" class="productList hidden">
+      <h4 class="headding">Quick Bites</h4>
+        <p class="sub-headding">Snacks available on the go.</p>
+   <div class="bestsellerContainer">
+         <div class="bestsellerProduct ">
+            <div class="bestsellerProductImg">
+                <img src="Roasted & Salted Cashew 50 gms.png" alt="">
+                <h5>₹190</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Roasted & Salted Cashew 50 gms</h5>
+                <p>Net weight - 50g</p>
+                <p class="productInfo">Kcal - 152 per serve Serving Size - 25g (Net weight - 50g) Allergen: Nuts</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+        <div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Salted Almond Chocolate Bites -50Gm.jpg" alt="">
+                <h5>₹195</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Salted Almond Chocolate Bites</h5>
+                <p>Net weight - 50g</p>
+                <p class="productInfo">Kcal - 146 per serve Serving Size - 25g (Net weight - 50g) Allergen: Nuts, Soy, May contain Milk</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="Hazelnut Cinnamon Chocolate Bites -50Gm.jpg" alt="">
+                <h5>₹195</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>Hazelnut Chocolate Bites -50Gm</h5>
+                <p>Net weight - 50g</p>
+                <p class="productInfo">Kcal - 147 per serve Serving Size - 25g (Net weight - 50g) Allergen: Milk, Nuts, Soy</p>
+                <button>Add Item</button>
+            </div>
+        </div><div class="bestsellerProduct">
+            <div class="bestsellerProductImg">
+                <img src="COFFEE CHOCO ALMOND BARKS.jpg" alt="">
+                <h5>₹395</h5>
+            </div>
+            <div class="bestsellerProductInfo">
+                <img src="veg.svg" alt="">
+                <h5>COFFEE CHOCO ALMOND BARKS</h5>
+                <p>Net weight - 50g</p>
+                <p class="productInfo">Experience the perfect blend of Bombay Sweet Shop’s iconic chocolate barks with Aurelia’ signature espresso and roasted almonds in this irresistible Diwali special. (Net Weight: 100g)</p>
+                <button>Add Item</button>
+            </div>
+        </div>
+   </div>
+    </div>
+
+</section>
+
+<!-- CART POPUP -->
+<div id="cartPopup" class="cart-popup hidden">
+    <div class="cart-header">
+        <h3>Your Cart </h3>
+        <button id="closeCart">X</button>
+    </div>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+        <button class="place-order">Place Order</button>
+    </div>
+</div>
+
+<section id="aboutSection" class="aboutSection hidden">
+    <div class="aboutUsContainer">
+        <h1>Our Heritage</h1>
+        <h4>Every day, we go to work hoping to do two things: share great coffee with our friends and help make the world a little better. It was true when the first Starbucks opened in 1971, and it’s just as true today.</h4>
+        <p>Back then, it began as a small, humble store nestled in a historic marketplace. From a modest storefront, the brand focused on offering carefully selected, freshly roasted whole-bean coffees sourced from some of the finest growing regions in the world. The name was inspired by classic literature and maritime history, reflecting the romance of long journeys, distant shores, and the early traders who carried coffee across the seas. From the very beginning, a deep respect for craft, quality, and tradition shaped everything that followed.</p>
+        <p>In the early 1980s, a young entrepreneur stepped into a small coffee store and took his first sip of a bold, aromatic brew. That moment sparked a passion that quickly turned into purpose, and within a year, he joined the journey—helping shape a vision rooted in quality and love for great coffee.</p>
+        <p>In 1983, a journey to Italy changed everything. Surrounded by the warmth of bustling cafés and the rhythm of everyday conversations, coffee became more than a drink—it became a feeling. Inspired by the sense of belonging found in those coffee bars, a vision emerged to create a welcoming place where people could slow down, connect, and feel at home. After stepping away to chase that dream, the founder returned with renewed purpose and local support, ready to turn inspiration into reality.</p>
+         <p>From the start, it was never just about coffee. It was about honoring tradition, sharing stories, and bringing people together.</p>
+         <p>Our mission to inspire and nurture the human spirit – one person, one cup and one neighbourhood at a time.</p>
+        <p>Today, with store in more than 75 markets, Starbucks is the premier roaster and retailer of speciality coffee in the world. And with every cup, we strive to bring both our heritage and an exceptional experience to life.</p>
+         <h1>Our Company</h1>
+<h4>To say Aurelia purchases and roasts high-quality whole bean coffees is very true. That’s the essence of what we do – but it hardly tells the whole story.</h4>
+<p>Our coffeehouses have become a beacon for coffee lovers everywhere. Why do they insist on Aurelia? Because they know they can count on genuine service, an inviting atmosphere and a superb cup of expertly roasted and richly brewed coffee every time.</p>
+<h4>Expect More Than Coffee</h4>
+<p>We are passionate purveyors of coffee and everything else that goes with a rewarding coffeehouse experience. We also offer a selection of premium Tazo® teas, fine pastries, and other delectable treats to please the taste buds. And the music you hear in store is chosen for its artistry and appeal. People come to Aurelia to chat, meet up, or work.
+
+We’re a neighborhood gathering place, a part of the daily routine – and we couldn’t be happier about it. Get to know us and you’ll see: we are so much more than what we brew.</p>
+</div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+    <script src="test.js"></script>
+</body>
+</html>
+
+
+
+
+
+

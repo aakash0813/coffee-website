@@ -1,0 +1,1019 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body , html{
+ overflow-x: hidden;
+}
+
+.hamburger{
+    font-size: 30px;
+    cursor: pointer;
+    display: none;
+}
+.navbar{
+    display: flex;
+    justify-content: start;
+    background-color:  white;
+    height: 80px;
+    border-bottom: solid 2px black;
+}
+
+.logo img{
+    margin-left: 80px;
+    height: 78px;
+    width: 80px;
+     border-radius: 50px;
+}
+.footerLogo img{
+    height: 78px;
+    width: 80px;
+    border-radius: 50px;
+}
+.nav-links{
+    margin-left: 80px;
+    display: flex;
+    text-decoration: none; 
+    gap: 100px;
+}
+.nav-links a {
+    color: black;   
+    text-decoration: none;
+}
+.nav-links :hover a {
+    color:  #198754;   
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+.nav-links li{
+    margin-top: 25px;
+    justify-content: space-between;
+    list-style: none;
+    text-decoration: none; 
+}
+.account{
+    margin-left: 400px;
+     display: flex;
+     gap: 70px;
+     margin-top: 25px;
+}
+.account img{
+     
+    height: 30px;
+    width: 30px;
+}
+.name{
+    background-color: rgb(3, 53, 3);
+    height: 60px;
+    
+}
+.name h4{
+    color: white;
+    margin-left: 6%;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+
+.coffeeImg{
+    height: 200px;
+    width: 100px;
+}
+.topic{
+    margin: 20px auto;
+    background-image: linear-gradient(to right, #4E342E , #dbbd92);
+    display: grid;
+    grid-template-columns: 100px 500px 1fr;
+    border-radius: 20px;
+}
+.topicInfo{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.topicInfo h5{
+     font-size: 18px;   
+}
+.topicInfo h2{
+     margin-top: 20px;
+     font-size: 18px;   
+}
+.topicInfo h4{
+     margin-top: 20px; 
+     width: 100%;  
+     font-size: 15px;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+}
+.infoButton{
+     margin-left: 280px;
+     margin-top: 150px; 
+    
+}
+.infobutton{
+     color: white;
+     background-color: #198754;
+     padding: 10px 40px;
+     border-radius: 30px;
+     border: none;
+     font-weight: 600;
+}
+.decor{
+    background-image: linear-gradient(to bottom, #2C1B18, #5D4037);
+}
+.slider-container {
+    position: relative;
+    overflow: hidden;
+}
+.decor .topicInfo{
+ color: white;
+}
+.decor .topicInfo h2{
+     margin-top: 20px;
+     font-size: 18px;   
+}
+.decor .topicInfo h4{
+     margin-top: 20px;
+     font-size: 15px;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+}
+.slide {
+    position: absolute;
+    width: 90%;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Visible slide */
+.slide.active {
+    opacity: 1;
+    transform: translateX(0);
+    position: relative;
+}
+
+/* Slide moving out to left */
+.slide.exit-left {
+    transform: translateX(-100%);
+}
+
+/* Slide moving out to right */
+.slide.exit-right {
+    transform: translateX(100%);
+}
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    font-size: 22px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.arrow.left {
+    left: 3%;
+    background-color: white;
+    color: green;
+}
+
+.arrow.right {
+    right: 3%;
+    background-color: white;
+    color: green;
+}
+.handcraftedInfo{
+    color: rgb(3, 53, 3);
+    text-align: center;
+ margin-top: 30px;
+}
+.festive img{
+     height: 150px;
+    width: 150px;
+    border-radius: 150px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+.festive img:hover{
+    border: solid 2px;
+    border-color: #198754;
+    transform: translateY(-10px);
+    cursor: pointer;
+}
+.handcraftedProducts{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+.festive h5{
+     margin-top: 10px;
+}
+.recommends{
+    margin-top: 90px;
+    background-color: rgb(239, 238, 238);
+    height: 330px;
+}
+.recommendsInfo{
+    color: rgb(3, 53, 3);
+    margin-left: 5%;
+    display: flex;
+}
+.recommendsInfo h1{
+    margin-top: 20px;
+    font-weight: 600;
+    
+}
+.recommendsInfo img{
+    margin-left: 73%;
+}
+.recommendsProduct{
+    background-color: white;
+    width: 400px;
+    height: 170px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    margin-left: 50px;
+
+    border-radius: 10px;
+}
+.recommendsProductImg img{
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+}
+.recommendsProductImg h5{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.recommendsProductImg{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.recommendsProductInfo{
+    margin-top: 23px;
+}
+.recommendsProductInfo p{
+   font-size: 10px;
+   padding-top: 5px;
+}
+.recommendsProductInfo button{
+     color: white;
+     background-color: #198754;
+     padding: 10px 40px;
+     border-radius: 30px;
+     border: none;
+     font-weight: 600;
+     margin-top: 50px;
+     margin-left: 70px;
+}
+.footer{
+    margin-top: 30px;
+    background-color: rgb(3, 53, 3);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    justify-content: space-around;
+   
+}
+.footerLogo{
+    margin-top: 50px;
+    justify-content: center;
+     align-items: center;
+     margin-left: 50px;
+}
+.footer ul{
+    margin-top: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.footer li{
+    list-style-type: none;
+    padding: 20px 0;
+}
+.footer li:hover {
+    color: #c4ead8;
+    cursor: pointer;
+}
+.hr{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.footerFinal{
+    background-color: rgb(3, 53, 3);
+}
+.footerFinal{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+   align-items: center;
+    height: 80px;
+}
+
+.headding{
+    margin-left: 38px;
+}
+.sub-headding{
+    margin-left: 38px;
+    margin-top: 5px;
+    font-family:  Arial, Helvetica, sans-serif;
+    color: rgb(108, 108, 108);
+}
+.bestsellerProduct:hover{
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+
+
+.hidden {
+    display: none;
+}
+
+
+
+.menuCategories {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.categoryBtn {
+    padding: 10px 20px;
+    background: #198754;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.categoryBtn:hover {
+    background: #145f3a;
+}
+
+.productList {
+   background-color: white;
+}
+
+.productList ul {
+    margin-top: 10px;
+    line-height: 30px;
+}
+
+#festive{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}
+.bestsellerContainer{
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr;
+     justify-content: space-around;
+     margin-left: 20px; 
+     margin-bottom: 30px;
+} 
+
+.bestsellerProduct{
+     background-color: rgb(239, 238, 238);
+    width: 370px;
+    height: 170px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    margin-left: 20px; 
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.bestsellerProductInfo p {
+    margin-top: 5px;
+    width: 150px;           /* your desired width */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;  /* number of lines */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.bestsellerProductImg img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+.bestsellerProductImg h5{
+    margin-top: 10px;
+    margin-left: 25%;
+}
+.bestsellerProductImg{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.bestsellerProductInfo{
+    margin-top: 23px;
+}
+.bestsellerProductInfo p{
+   font-size: 10px;
+   padding-top: 5px;
+   
+}
+.bestsellerProductInfo button{
+     color: white;
+     background-color: #198754;
+     padding: 10px 40px;
+     border-radius: 30px;
+     border: none;
+     font-weight: 600;
+     margin-top: 10px;
+     margin-left: 60px;
+}
+.bestsellerProductImg :hover{
+    cursor: pointer;
+} 
+.bestsellerProductInfo button:hover {
+    cursor: pointer;
+} 
+#bestseller{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}#drinks{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}#home{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}
+#food{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+}
+#merch{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}#ready{
+    margin-top: 90px;
+    height: auto;
+     background-color: white;
+    
+}
+.productInfo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2px;
+}
+#merch button{
+    margin-top: 23%;
+}
+
+ /* Blur all cards when something is active */
+.bestsellerContainer.blurred .bestsellerProduct {
+    filter: blur(4px);
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+/* Active (zoomed + centered) card */
+.bestsellerProduct.active {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.3); /* zoom + center */
+    z-index: 1000;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    filter: blur(0) !important;
+    pointer-events: auto;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+/* Smooth animation for card contents */
+.bestsellerProductImg img,
+.bestsellerProductInfo {
+    transition: 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+/* Blur others */
+.bestsellerContainer.blurred .bestsellerProduct {
+    filter: blur(4px);
+    pointer-events: none;
+}
+
+/* FULL NEW DESIGN */
+.bestsellerProduct.expandedCard {
+    
+    top: 50%;;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1000px;         /* Change size */
+    height: 300px; 
+    background: #ffffff;  /* Background color */
+    border-radius: 20px;  /* Rounded corners */
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+             /* Inner spacing */
+    z-index: 1000;  
+   display: grid;
+   grid-template-columns: 200px 1fr;
+    transition: all 0.3s ease;
+}
+
+/* Inside elements can also be changed */
+.bestsellerProduct.expandedCard .bestsellerProductImg img {
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    margin-top: -10px;   
+}
+.bestsellerProduct.expandedCard .bestsellerProductImg h5 {
+    margin-left: 47%;
+}
+
+.bestsellerProduct.expandedCard .bestsellerProductInfo h5 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.bestsellerProduct.expandedCard .bestsellerProductInfo p {
+    font-size: 12px;
+    margin-top: 8px;
+    width: 90%;
+    margin-left: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    color: rgb(167, 168, 169);
+}
+.bestsellerProduct.expandedCard .bestsellerProductInfo img {
+    margin-left: 40px;
+}
+
+.bestsellerProduct.expandedCard .bestsellerProductInfo .productInfo {
+    color: #495057;
+    font-size: 13px;
+}
+
+.bestsellerProduct.expandedCard button {
+    display: none;
+}
+
+.cart-popup {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 380px;
+    height: auto;
+    background: #fff;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    z-index: 99999;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-popup.hidden {
+    display: none;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    margin: 12px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.qty-controls button {
+    padding: 5px 10px;
+    margin: 0 5px;
+}
+
+.place-order {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: green;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+.shoppingCart {
+    position: relative;
+    width: 40px;
+    cursor: pointer;
+    
+}
+
+/* Badge */
+.shoppingCart::after {
+    content: attr(data-count);
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: red;
+    color: white;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+    visibility: visible;
+}
+
+/* Show badge only when count > 0 */
+.shoppingCart[data-count]:not([data-count="0"])::after {
+    visibility: visible;
+}
+/* About us Container */
+.aboutUsContainer{
+    margin-bottom: 20px;
+}
+.aboutUsContainer h1{
+     color: rgb(3, 53, 3);
+    margin-left: 5%;
+    margin-top: 20px;
+}
+.aboutUsContainer h4{  
+    margin-left: 5%;
+    margin-top: 20px;
+    font-size: 20px;
+    width: 90%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+}.aboutUsContainer p{   
+    margin-left: 5%;
+    margin-top: 20px;
+    width: 90%;
+    font-size: 15px;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+
+
+
+
+
+/* ===================== MOBILE VIEW ===================== */
+
+@media only screen and (max-width: 850px){
+.nav-links{
+        display: none;           /* hide nav links */
+        flex-direction: row;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 332px;
+        background: white;
+        padding: 20px 0;
+        border: 2px solid black;
+        height: 62px;
+     
+    }
+   .nav-links li{
+        width: 5%;              /* each li full width */
+        padding: 5px ;       /* adjust spacing */
+        margin: 0;                /* remove margin */
+        list-style: none;
+    }
+
+    .nav-links li a{
+        display: block;           /* a fills li */
+        width: 5%;   
+        font-size : 18px;          /* adjust text size */
+        color: black;
+    }
+    .nav-links.show{
+        display: flex;           /* visible when toggled */
+        
+        
+    }
+
+    .hamburger{
+        display: block;          /* show hamburger */
+        margin-left: 51%;
+       align-items: center;
+    }
+
+    .account{
+        margin-left: auto;
+        
+    }
+    .shoppingCart{
+        align-items: center;
+        margin-top: -15px;
+    }
+    .avatar{
+        display: none;
+    }
+
+/* ---------------- NAVBAR ---------------- */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    width: 100%;
+}
+
+.logo img{
+    height: 32px;
+    width: auto;
+}
+
+.menu-btn{
+    width: 30px;
+    display: block;
+    cursor: pointer;
+}
+
+
+
+
+
+/* ---------------- PAGE ALIGNMENT ---------------- */
+
+.name{
+    width: 100%;
+    text-align: start;
+    
+}
+.name h4{
+    padding: 20px 0;
+   
+}
+
+/* Coffee image */
+.coffeeImg{
+    width: 60px;
+    height: auto;
+}
+
+/* ---------------- TOPIC CARD ---------------- */
+
+.topic{
+    margin: 20px auto;
+    width: 90%;           /* FITS ANY PHONE */
+    padding: 10px;
+    background-image: linear-gradient(to right, #4E342E , #dbbd92);
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    border-radius: 15px;
+    gap: 10px;
+}
+
+.topicInfo h2{
+    font-size: 12px;
+    margin-top: 5px;
+}
+.topicInfo h4{
+    font-size: 11px;
+}
+.infoButton{
+    display: none;
+}
+/* ---------------- HANDCRAFTED SECTION ---------------- */
+
+.festive img{
+    width: 80px;
+    height: 80px;
+}
+
+.handcraftedProducts{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 90%;
+    margin: 10px auto;
+    gap: 15px;
+    justify-items: center;
+}
+
+/* ---------------- RECOMMENDS ---------------- */
+
+.recommends{
+    width: 100%;
+    margin-top: 30px;
+    text-align: start;
+    
+}
+
+.recommendsInfo img{
+    width: 80px;
+    height: 80px;
+    margin-left: 20%;
+}
+
+.recommendsProduct{
+    width: 90%;
+    margin: 15px auto;
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    gap: 10px;
+    
+}
+.recommendsProductInfo{
+ 
+  text-align: left;
+  margin-left: 30px;
+}
+.recommendsProductImg img{
+    width: 80px;
+    height: 80px;
+}
+
+.recommendsProductInfo p{
+    font-size: 12px;
+}
+
+.recommendsProductInfo button{
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 30px;
+    margin-left: 100px;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+.footer{
+    display: flex;
+    flex-direction: column;
+    
+  
+    width: 100%;
+    margin-top: 30px;
+    
+}
+
+.footerLogo{
+    
+    margin-left: 10%;
+}
+
+.footer ul{
+    font-size: 18px;
+    margin-left: 10%;
+}
+
+.footer li{
+    padding: 6px 0;
+    margin-left: 10%;
+    
+}
+.footerFinal{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.pInfo{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    justify-content: center;
+}
+.footerFinal .info{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+      justify-content: center;
+      color: white;
+}
+#festive{
+    margin-top: 20px;   
+    margin-bottom: 30px;
+}
+#bestseller{
+   margin-top: 20px;
+margin-bottom: 30px;
+}#drinks{
+   margin-top: 20px;
+    margin-bottom: 30px;
+}#home{
+   margin-top: 20px;
+ margin-bottom: 30px;    
+}#merch{
+    margin-top: 20px;
+ margin-bottom: 30px;  
+    
+}#ready{
+    margin-top: 20px;
+ margin-bottom: 30px;     
+}
+#food{
+    margin-top: 20px;
+ margin-bottom: 30px;     
+}
+.bestsellerContainer{
+     display: grid;
+     grid-template-columns: 1fr;
+     justify-content: center;  
+}
+.bestsellerProduct{
+    width: 370px;
+    height: 170px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+   margin-left: 1px;
+    
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.headding{
+    margin-left: 10px;
+}
+.sub-headding{
+    margin-left: 10px;  
+}
+.bestsellerProduct.expandedCard { 
+    width: 300px;         /* Change size */
+    height: auto; 
+    display: flex;
+    flex-direction: column;
+}
+.bestsellerProduct.expandedCard .bestsellerProductImg img {
+   margin-left: 4%;
+    
+}
+.bestsellerProduct.expandedCard .bestsellerProductInfo h5 {
+
+    margin-left: 0;
+}
+.bestsellerProduct.expandedCard .bestsellerProductImg h5 {
+    margin-left: 37%;
+}
+.bestsellerProduct.expandedCard .bestsellerProductInfo p {
+    margin-left: 0;
+}
+.bestsellerProduct.expandedCard .bestsellerProductInfo img {
+    margin-left: 0;
+}
+.cart-popup {
+    margin-top: 20%;
+    width: 100%;
+    height: auto;
+   
+}
+   .nav-links {
+        display: none;
+    }
+
+    .nav-links.show {
+        display: flex;
+        flex-direction: row;
+    }
+
+}

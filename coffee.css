@@ -768,14 +768,21 @@ a{
 }
 
 .logo img{
-    height: 32px;
+    height: 60px;
     width: auto;
+    margin-left: 20%;
 }
-
+.hamburger{
+    margin-left: 60%;
+    margin-top: 2px;
+    align-items: center;
+    
+}
 .menu-btn{
     width: 30px;
     display: block;
     cursor: pointer;
+    align-items: center;
 }
 
 
@@ -790,8 +797,8 @@ a{
     
 }
 .name h4{
-    padding: 20px 0;
-   
+    text-align: left;
+    margin-left: 35px;
 }
 
 /* Coffee image */
@@ -822,6 +829,16 @@ a{
 }
 .infoButton{
     display: none;
+}
+.decor .topicInfo h2{
+     margin-top: 2px;
+     font-size: 15px;   
+}
+.decor .topicInfo h4{
+     margin-top: 10px;
+     font-size: 15px;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
 }
 /* ---------------- HANDCRAFTED SECTION ---------------- */
 
@@ -917,20 +934,23 @@ a{
 .footerFinal{
     display: grid;
     grid-template-columns: 1fr;
+    height: auto;
 }
 .pInfo{
-    margin-top: 10px;
+    margin-top: 20px;
     display: flex;
     flex-direction: row;
     color: white;
     justify-content: center;
+    
 }
 .footerFinal .info{
-    margin-top: 10px;
+    margin-top: 20px;
     display: flex;
     flex-direction: row;
       justify-content: center;
       color: white;
+      margin-bottom: 20px;
 }
 #festive{
     margin-top: 20px;   
@@ -1014,6 +1034,11 @@ margin-bottom: 30px;
     .nav-links.show {
         display: flex;
         flex-direction: row;
+        margin-left: 0px;
+        margin-right: 0px;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
     }
 
 }
